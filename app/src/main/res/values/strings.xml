@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ninja VPN</string>
+    <string name="channel_name">VPN status</string>
+    <string name="channel_desc">Shows the tunnel state while Ninja VPN is running</string>
+    <string name="notif_connecting">Connecting…</string>
+    <string name="notif_connected">DNS is protected</string>
+    <string name="notif_killswitch">Kill switch holding the tunnel</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="err_establish">Could not create the tunnel interface</string>
+    <string name="err_killswitch_hold">Tunnel failed — kill switch keeps DNS blocked</string>
+    <string name="err_generic">Connection failed</string>
+    <string name="err_denied">VPN permission was not granted</string>
+</resources>
