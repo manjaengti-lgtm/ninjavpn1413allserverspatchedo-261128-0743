@@ -30,6 +30,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -82,8 +83,8 @@ fun SettingsScreen(vm: VpnViewModel, onBack: () -> Unit) {
 
             Protocol.entries.forEach { protocol ->
                 OptionRow(
-                    title = protocol.label,
-                    subtitle = protocol.note,
+                    title = stringResource(protocol.labelRes),
+                    subtitle = stringResource(protocol.noteRes),
                     selected = settings.protocol == protocol,
                     onClick = { vm.setProtocol(protocol) }
                 )
@@ -93,7 +94,7 @@ fun SettingsScreen(vm: VpnViewModel, onBack: () -> Unit) {
 
             DnsMode.entries.forEach { mode ->
                 OptionRow(
-                    title = mode.label,
+                    title = stringResource(mode.labelRes),
                     subtitle = mode.secondary?.let { "${mode.primary} · $it" } ?: mode.primary,
                     selected = settings.dns == mode,
                     onClick = { vm.setDns(mode) }
@@ -104,7 +105,7 @@ fun SettingsScreen(vm: VpnViewModel, onBack: () -> Unit) {
 
             ThemeMode.entries.forEach { mode ->
                 OptionRow(
-                    title = mode.label,
+                    title = stringResource(mode.labelRes),
                     subtitle = null,
                     selected = settings.themeMode == mode,
                     onClick = { vm.setTheme(mode) }

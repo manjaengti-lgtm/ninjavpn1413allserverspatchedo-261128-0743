@@ -355,7 +355,9 @@ class TunnelEngine(
 
         private suspend fun run() = coroutineScope {
             runCatching { service.protect(socket) }
-            runCatching { socket.soTimeout = if (serverPort == 53) DNS_TIMEOUT_MS else UDP_IDLE_MS }
+            runCatching {
+                socket.soTimeout = (if (serverPort == 53) DNS_TIMEOUT_MS else UDP_IDLE_MS).toInt()
+            }
             val target = InetAddress.getByAddress(serverIp)
 
             val sender = launch {
