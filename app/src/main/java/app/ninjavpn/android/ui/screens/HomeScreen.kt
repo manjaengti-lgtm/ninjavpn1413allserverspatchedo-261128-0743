@@ -89,9 +89,10 @@ fun HomeScreen(
     }
 
     val stateSubtitle = when (status.state) {
-        ConnectionState.DISCONNECTED -> "Tap connect to protect your DNS lookups"
+        ConnectionState.DISCONNECTED -> "Tap connect to send your traffic through the tunnel"
         ConnectionState.CONNECTING -> "Setting up the tunnel to ${status.serverName ?: server.city}"
-        ConnectionState.CONNECTED -> "DNS queries run through ${status.serverName ?: server.city}"
+        ConnectionState.CONNECTED -> status.message
+            ?: "All traffic is tunnelled through ${status.serverName ?: server.city}"
         ConnectionState.DISCONNECTING -> "Closing the tunnel"
         ConnectionState.ERROR -> status.message ?: "Something went wrong"
     }
@@ -259,7 +260,7 @@ fun HomeScreen(
 
             Text(
                 text = "Subscription removed — every server, premium marked or not, connects. " +
-                    "DNS goes through the tunnel, other traffic keeps your normal speed.",
+                    "The tunnel carries TCP, UDP and DNS, with a fallback resolver if the chosen one stops answering.",
                 style = MaterialTheme.typography.bodyMedium,
                 textAlign = TextAlign.Center,
                 color = MaterialTheme.colorScheme.onSurfaceVariant

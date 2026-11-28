@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">VPN স্ট্যাটাস</string>
+    <string name="channel_desc">নিনজা VPN চলার সময় টানেলের অবস্থা দেখায়</string>
+    <string name="notif_connecting">সংযুক্ত হচ্ছে…</string>
+    <string name="notif_connected">ট্রাফিক টানেলের ভিতর দিয়ে যাচ্ছে</string>
+    <string name="notif_killswitch">কিল সুইচ টানেল ধরে রেখেছে</string>
+    <string name="action_disconnect">বিচ্ছিন্ন</string>
+    <string name="action_connect">সংযোগ</string>
+    <string name="action_please_wait">অপেক্ষা করুন…</string>
+    <string name="action_reset">সব সেটিংস রিসেট করুন</string>
+    <string name="err_establish">টানেল ইন্টারফেস তৈরি করা যায়নি</string>
+    <string name="err_killswitch_hold">টানেল ব্যর্থ — কিল সুইচ ট্রাফিক বন্ধ রেখেছে</string>
+    <string name="err_generic">সংযোগ ব্যর্থ</string>
+    <string name="err_denied">VPN অনুমতি দেওয়া হয়নি</string>
+    <string name="warn_no_dns">সংযুক্ত — নাম খোঁজা এখনো উত্তর দিচ্ছে না</string>
+
+    <string name="title_home">Ninja VPN</string>
+    <string name="title_settings">সেটিংস</string>
+    <string name="title_servers">অবস্থান বাছুন</string>
+    <string name="title_about">সম্পর্কে</string>
+    <string name="cd_about">সম্পর্কে</string>
+    <string name="cd_settings">সেটিংস</string>
+    <string name="cd_back">ফিরে যান</string>
+    <string name="cd_choose_location">অবস্থান বাছুন</string>
+    <string name="cd_selected">নির্বাচিত</string>
+
+    <string name="state_disconnected">সংযুক্ত নয়</string>
+    <string name="state_connecting">সংযুক্ত হচ্ছে…</string>
+    <string name="state_connected">সুরক্ষিত</string>
+    <string name="state_disconnecting">বিচ্ছিন্ন হচ্ছে…</string>
+    <string name="state_error">সংযোগে সমস্যা</string>
+    <string name="sub_disconnected">টানেল দিয়ে ট্রাফিক পাঠাতে সংযোগ চাপুন</string>
+    <string name="sub_connecting">%1$s-এ টানেল তৈরি হচ্ছে</string>
+    <string name="sub_connected">সব ট্রাফিক %1$s দিয়ে যাচ্ছে</string>
+    <string name="sub_disconnecting">টানেল বন্ধ হচ্ছে</string>
+    <string name="sub_error">কিছু সমস্যা হয়েছে</string>
+
+    <string name="label_location">অবস্থান</string>
+    <string name="auto_connect">অটো-সংযোগ</string>
+    <string name="kill_switch">কিল সুইচ</string>
+    <string name="on">চালু</string>
+    <string name="off">বন্ধ</string>
+    <string name="auto_connect_state">অটো-সংযোগ: %1$s</string>
+    <string name="kill_switch_state">কিল সুইচ: %1$s</string>
+    <string name="protocol_dns_state">প্রোটোকল: %1$s   ·   DNS: %2$s</string>
+    <string name="home_footer">সাবস্ক্রিপশন সরানো হয়েছে — প্রিমিয়াম চিহ্নিত সব সার্ভারেই সংযোগ হয়। টানেল TCP, UDP ও DNS বহন করে; নির্বাচিত DNS উত্তর না দিলে বিকল্প রিজলভার ব্যবহার হয়।</string>
+
+    <string name="search_hint">শহর বা দেশ খুঁজুন</string>
+    <string name="region_all">সব</string>
+    <string name="smart_title">স্মার্ট অবস্থান</string>
+    <string name="smart_subtitle">দ্রুততম সার্ভার</string>
+    <string name="premium_badge">প্রিমিয়াম</string>
+    <string name="no_match">“%1$s” এর সাথে কোনো সার্ভার মেলেনি।</string>
+
+    <string name="section_connection">সংযোগ</string>
+    <string name="section_protocol">প্রোটোকল</string>
+    <string name="section_dns">DNS</string>
+    <string name="section_appearance">চেহারা</string>
+    <string name="auto_connect_note">অ্যাপ খোলার সাথে সাথেই টানেল চালু হয়</string>
+    <string name="kill_switch_note">টানেল ব্যর্থ হলে DNS বন্ধ রেখে লিক আটকায়</string>
+    <string name="protocol_note">TCP ও UDP দুটোই টানেল দিয়ে যায়। TCP মোডে সাধারণ UDP বাদ যায় যাতে কড়া নেটওয়ার্কেও কাজ করে; DNS সবসময় চালু থাকে।</string>
+    <string name="protocol_auto">স্বয়ংক্রিয়</string>
+    <string name="protocol_auto_note">আপনার জন্য সেরা প্রোটোকল বাছা হয়</string>
+    <string name="protocol_udp">UDP</string>
+    <string name="protocol_udp_note">দ্রুততম — স্ট্রিমিংয়ের জন্য সেরা</string>
+    <string name="protocol_tcp">TCP</string>
+    <string name="protocol_tcp_note">কড়া নেটওয়ার্কে সবচেয়ে নির্ভরযোগ্য</string>
+    <string name="dns_auto">স্বয়ংক্রিয় (ক্লাউডফ্লেয়ার + গুগল)</string>
+    <string name="dns_cloudflare">ক্লাউডফ্লেয়ার</string>
+    <string name="dns_google">গুগল</string>
+    <string name="theme_dark">ডার্ক</string>
+    <string name="theme_light">লাইট</string>
+    <string name="theme_system">সিস্টেম</string>
+
+    <string name="about_heading">নিনজা VPN %1$s</string>
+    <string name="about_subtitle">প্যাকেজ app.ninjavpn.android — একই অ্যাপ, সাবস্ক্রিপশন গেট সরানো হয়েছে।</string>
+    <string name="about_changed_title">কী বদলানো হয়েছে</string>
+    <string name="about_changed_1">প্রতিটি সার্ভারের প্রিমিয়াম ফ্ল্যাগ সত্য করা হয়েছে।</string>
+    <string name="about_changed_2">সার্ভারে চাপ দিলেই সরাসরি নির্বাচন হয় — কোনো আপগ্রেড শিট নেই।</string>
+    <string name="about_changed_3">সার্ভার আইডি, প্রোটোকল, DNS ও সেটিংস অপরিবর্তিত।</string>
+    <string name="about_why_title">আগের বিল্ডে ট্রাফিক চলেনি কেন</string>
+    <string name="about_why_body">টানেলে কেবল DNS ঠিকানা রুট করা হতো, আর প্রতিটি উত্তর হাতে তৈরি করতে হতো। একটি খোঁজা ব্যর্থ হলেই সব অ্যাপের নাম সমাধান বন্ধ হয়ে ফোন সংযুক্ত দেখাত কিন্তু ইন্টারনেট কাজ করত না।</string>
+    <string name="about_now_title">এখন টানেল কী বহন করে</string>
+    <string name="about_now_body">একটি পূর্ণ টানেল: একটি ঠিকানা, ডিফল্ট রুট ও নির্বাচিত DNS। TCP ও UDP সুরক্ষিত সকেটে বাইরে পাঠানো হয় এবং উত্তর সঠিক চেকসামসহ ফেরত লেখা হয়, তাই পাতা, অ্যাপ ও খোঁজা সবই কাজ করে। নির্বাচিত DNS উত্তর না দিলে সাধারণ নেটওয়ার্কের রিজলভার ব্যবহার হয়। সংযোগ ব্যর্থ হলে কিল সুইচ ইন্টারফেস চালু রাখে (ট্রাফিক বন্ধ)।</string>
+    <string name="about_server_title">এখনো সার্ভার প্রান্তে</string>
+    <string name="about_server_body">প্যাচ শুধু অ্যাপের ভিতরের বাধা সরায়। ব্যাকএন্ড যদি অ্যাকাউন্ট ধরে প্রিমিয়াম টানেল সীমিত করে, তবে তা বন্ধ বা ধীর সংযোগ হিসেবে দেখা যায়।</string>
+</resources>

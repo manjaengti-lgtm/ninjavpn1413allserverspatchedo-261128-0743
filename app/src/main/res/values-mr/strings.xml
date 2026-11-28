@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">VPN स्थिती</string>
+    <string name="channel_desc">निंजा VPN चालू असताना बोगद्याची स्थिती दाखवते</string>
+    <string name="notif_connecting">जोडत आहे…</string>
+    <string name="notif_connected">रहदारी बोगद्यातून जात आहे</string>
+    <string name="notif_killswitch">किल स्विचने बोगदा धरून ठेवला आहे</string>
+    <string name="action_disconnect">डिस्कनेक्ट</string>
+    <string name="action_connect">कनेक्ट</string>
+    <string name="action_please_wait">थांबा…</string>
+    <string name="action_reset">सर्व सेटिंग्ज रीसेट करा</string>
+    <string name="err_establish">बोगदा इंटरफेस तयार होऊ शकला नाही</string>
+    <string name="err_killswitch_hold">बोगदा अयशस्वी — किल स्विच रहदारी बंद ठेवतो</string>
+    <string name="err_generic">कनेक्शन अयशस्वी</string>
+    <string name="err_denied">VPN परवानगी दिली नाही</string>
+    <string name="warn_no_dns">जोडले — नाव शोध अजून उत्तर देत नाही</string>
+
+    <string name="title_home">Ninja VPN</string>
+    <string name="title_settings">सेटिंग्ज</string>
+    <string name="title_servers">स्थान निवडा</string>
+    <string name="title_about">माहिती</string>
+    <string name="cd_about">माहिती</string>
+    <string name="cd_settings">सेटिंग्ज</string>
+    <string name="cd_back">मागे</string>
+    <string name="cd_choose_location">स्थान निवडा</string>
+    <string name="cd_selected">निवडलेले</string>
+
+    <string name="state_disconnected">जोडलेले नाही</string>
+    <string name="state_connecting">जोडत आहे…</string>
+    <string name="state_connected">सुरक्षित</string>
+    <string name="state_disconnecting">डिस्कनेक्ट होत आहे…</string>
+    <string name="state_error">कनेक्शनची अडचण</string>
+    <string name="sub_disconnected">बोगद्यातून रहदारी पाठवण्यासाठी कनेक्ट दाबा</string>
+    <string name="sub_connecting">%1$s पर्यंत बोगदा तयार होत आहे</string>
+    <string name="sub_connected">सर्व रहदारी %1$s मधून जात आहे</string>
+    <string name="sub_disconnecting">बोगदा बंद होत आहे</string>
+    <string name="sub_error">काहीतरी चुकले</string>
+
+    <string name="label_location">स्थान</string>
+    <string name="auto_connect">ऑटो-कनेक्ट</string>
+    <string name="kill_switch">किल स्विच</string>
+    <string name="on">चालू</string>
+    <string name="off">बंद</string>
+    <string name="auto_connect_state">ऑटो-कनेक्ट: %1$s</string>
+    <string name="kill_switch_state">किल स्विच: %1$s</string>
+    <string name="protocol_dns_state">प्रोटोकॉल: %1$s   ·   DNS: %2$s</string>
+    <string name="home_footer">सदस्यता काढली — प्रीमियम चिन्ह असो वा नसो, प्रत्येक सर्व्हर जोडतो. बोगदा TCP, UDP आणि DNS वाहतो; निवडलेला DNS उत्तर न दे तर पर्यायी रिझॉल्व्हर वापरला जातो.</string>
+
+    <string name="search_hint">शहर किंवा देश शोधा</string>
+    <string name="region_all">सर्व</string>
+    <string name="smart_title">स्मार्ट स्थान</string>
+    <string name="smart_subtitle">सर्वात वेगवान सर्व्हर</string>
+    <string name="premium_badge">प्रीमियम</string>
+    <string name="no_match">“%1$s” शी कोणताही सर्व्हर जुळला नाही.</string>
+
+    <string name="section_connection">कनेक्शन</string>
+    <string name="section_protocol">प्रोटोकॉल</string>
+    <string name="section_dns">DNS</string>
+    <string name="section_appearance">स्वरूप</string>
+    <string name="auto_connect_note">ॲप उघडताच बोगदा सुरू होतो</string>
+    <string name="kill_switch_note">बोगदा अयशस्वी झाल्यास DNS बंद ठेवून लीक टाळतो</string>
+    <string name="protocol_note">TCP आणि UDP दोन्ही बोगद्यातून जातात. TCP मोड सामान्य UDP काढून टाकतो जेणेकरून कडक नेटवर्कवरही चालते; DNS नेहमी चालू राहतो.</string>
+    <string name="protocol_auto">स्वयंचलित</string>
+    <string name="protocol_auto_note">तुमच्यासाठी सर्वोत्तम प्रोटोकॉल निवडला जातो</string>
+    <string name="protocol_udp">UDP</string>
+    <string name="protocol_udp_note">सर्वात वेगवान — स्ट्रीमिंगसाठी सर्वोत्तम</string>
+    <string name="protocol_tcp">TCP</string>
+    <string name="protocol_tcp_note">कडक नेटवर्कवर सर्वात विश्वासार्ह</string>
+    <string name="dns_auto">स्वयंचलित (क्लाउडफ्लेअर + गूगल)</string>
+    <string name="dns_cloudflare">क्लाउडफ्लेअर</string>
+    <string name="dns_google">गूगल</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="theme_light">लाइट</string>
+    <string name="theme_system">सिस्टम</string>
+
+    <string name="about_heading">निंजा VPN %1$s</string>
+    <string name="about_subtitle">पॅकेज app.ninjavpn.android — तेच ॲप, सदस्यता द्वार काढले.</string>
+    <string name="about_changed_title">काय बदलले</string>
+    <string name="about_changed_1">प्रत्येक सर्व्हरचा प्रीमियम फ्लॅग खरा केला आहे.</string>
+    <string name="about_changed_2">सर्व्हरवर टॅप थेट निवडीकडे जातो — अपग्रेड शीट नाही.</string>
+    <string name="about_changed_3">सर्व्हर आयडी, प्रोटोकॉल, DNS आणि सेटिंग्ज अभंग आहेत.</string>
+    <string name="about_why_title">मागील बिल्डमध्ये रहदारी का नव्हती</string>
+    <string name="about_why_body">बोगद्यात फक्त DNS पत्ते राउट केले जात आणि प्रत्येक उत्तर हाताने बनवावे लागत. एक शोध अयशस्वी झाला की सर्व ॲप्सचे नाव-निराकरण थांबत आणि फोन जोडलेला दिसत पण इंटरनेट चालत नसे.</string>
+    <string name="about_now_title">आता बोगदा काय वाहतो</string>
+    <string name="about_now_body">पूर्ण बोगदा: एक पत्ता, डीफॉल्ट राउट आणि निवडलेला DNS. TCP आणि UDP सुरक्षित सॉकेटवर बाहेर जातात आणि उत्तरे बरोबर चेकसमसह परत लिहिली जातात, त्यामुळे पाने, ॲप्स आणि शोध सर्व चालतात. निवडलेला DNS उत्तर न दे तर सामान्य नेटवर्कचा रिझॉल्व्हर वापरला जातो. कनेक्ट अयशस्वी झाला तर किल स्विच इंटरफेस चालू ठेवतो (रहदारी बंद).</string>
+    <string name="about_server_title">अजूनही सर्व्हरकडे</string>
+    <string name="about_server_body">पॅच ॲपची आतील अडवणूक काढते. बॅकएंड खात्यानुसार प्रीमियम बोगदा मर्यादित करत असेल तर ते तुटलेले किंवा संथ कनेक्शन म्हणून दिसते.</string>
+</resources>

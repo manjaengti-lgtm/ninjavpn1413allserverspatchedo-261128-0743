@@ -38,7 +38,7 @@ class SettingsRepository(context: Context) {
             protocol = Protocol.fromName(prefs[Keys.PROTOCOL]),
             dns = DnsMode.fromName(prefs[Keys.DNS]),
             themeMode = ThemeMode.fromName(prefs[Keys.THEME]),
-            serverId = prefs[Keys.SERVER] ?: ServerCatalog.default.id
+            serverId = prefs[Keys.SERVER] ?: ServerCatalog.smart.id
         )
     }
 

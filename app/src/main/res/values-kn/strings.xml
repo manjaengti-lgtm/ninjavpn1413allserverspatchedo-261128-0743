@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">VPN ಸ್ಥಿತಿ</string>
+    <string name="channel_desc">ನಿಂಜಾ VPN ಚಾಲನೆಯಲ್ಲಿರುವಾಗ ಸುರಂಗದ ಸ್ಥಿತಿ ತೋರಿಸುತ್ತದೆ</string>
+    <string name="notif_connecting">ಸಂಪರ್ಕಿಸುತ್ತಿದೆ…</string>
+    <string name="notif_connected">ಸಂಚಾರ ಸುರಂಗದ ಮೂಲಕ ಹೋಗುತ್ತಿದೆ</string>
+    <string name="notif_killswitch">ಕಿಲ್ ಸ್ವಿಚ್ ಸುರಂಗವನ್ನು ಹಿಡಿದಿದೆ</string>
+    <string name="action_disconnect">ಸಂಪರ್ಕ ಕಡಿತ</string>
+    <string name="action_connect">ಸಂಪರ್ಕಿಸು</string>
+    <string name="action_please_wait">ನಿರೀಕ್ಷಿಸಿ…</string>
+    <string name="action_reset">ಎಲ್ಲಾ ಸೆಟ್ಟಿಂಗ್ ಮರುಹೊಂದಿಸಿ</string>
+    <string name="err_establish">ಸುರಂಗ ಇಂಟರ್ಫೇಸ್ ರಚಿಸಲಾಗಲಿಲ್ಲ</string>
+    <string name="err_killswitch_hold">ಸುರಂಗ ವಿಫಲ — ಕಿಲ್ ಸ್ವಿಚ್ ಸಂಚಾರ ತಡೆದಿಡುತ್ತದೆ</string>
+    <string name="err_generic">ಸಂಪರ್ಕ ವಿಫಲ</string>
+    <string name="err_denied">VPN ಅನುಮತಿ ನೀಡಿಲ್ಲ</string>
+    <string name="warn_no_dns">ಸಂಪರ್ಕಗೊಂಡಿದೆ — ಹೆಸರು ಹುಡುಕಾಟ ಇನ್ನೂ ಉತ್ತರಿಸುತ್ತಿಲ್ಲ</string>
+
+    <string name="title_home">Ninja VPN</string>
+    <string name="title_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="title_servers">ಸ್ಥಳ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="title_about">ಪರಿಚಯ</string>
+    <string name="cd_about">ಪರಿಚಯ</string>
+    <string name="cd_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="cd_back">ಹಿಂದೆ</string>
+    <string name="cd_choose_location">ಸ್ಥಳ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="cd_selected">ಆಯ್ಕೆಯಾಗಿದೆ</string>
+
+    <string name="state_disconnected">ಸಂಪರ್ಕವಿಲ್ಲ</string>
+    <string name="state_connecting">ಸಂಪರ್ಕಿಸುತ್ತಿದೆ…</string>
+    <string name="state_connected">ಸುರಕ್ಷಿತ</string>
+    <string name="state_disconnecting">ಸಂಪರ್ಕ ಕಡಿತಗೊಳ್ಳುತ್ತಿದೆ…</string>
+    <string name="state_error">ಸಂಪರ್ಕ ಸಮಸ್ಯೆ</string>
+    <string name="sub_disconnected">ಸುರಂಗದ ಮೂಲಕ ಸಂಚಾರ ಕಳುಹಿಸಲು ಸಂಪರ್ಕಿಸು ಒತ್ತಿ</string>
+    <string name="sub_connecting">%1$s ಗೆ ಸುರಂಗ ಸಿದ್ಧವಾಗುತ್ತಿದೆ</string>
+    <string name="sub_connected">ಎಲ್ಲಾ ಸಂಚಾರ %1$s ಮೂಲಕ ಹೋಗುತ್ತಿದೆ</string>
+    <string name="sub_disconnecting">ಸುರಂಗ ಮುಚ್ಚುತ್ತಿದೆ</string>
+    <string name="sub_error">ಏನೋ ತಪ್ಪಾಗಿದೆ</string>
+
+    <string name="label_location">ಸ್ಥಳ</string>
+    <string name="auto_connect">ಸ್ವಯಂ ಸಂಪರ್ಕ</string>
+    <string name="kill_switch">ಕಿಲ್ ಸ್ವಿಚ್</string>
+    <string name="on">ಆನ್</string>
+    <string name="off">ಆಫ್</string>
+    <string name="auto_connect_state">ಸ್ವಯಂ ಸಂಪರ್ಕ: %1$s</string>
+    <string name="kill_switch_state">ಕಿಲ್ ಸ್ವಿಚ್: %1$s</string>
+    <string name="protocol_dns_state">ಪ್ರೋಟೊಕಾಲ್: %1$s   ·   DNS: %2$s</string>
+    <string name="home_footer">ಚಂದಾದಾರಿಕೆ ತೆಗೆದಿದೆ — ಪ್ರೀಮಿಯಂ ಗುರುತಿರಲಿ ಇಲ್ಲದಿರಲಿ, ಪ್ರತಿ ಸರ್ವರ್ ಸಂಪರ್ಕಗೊಳ್ಳುತ್ತದೆ. ಸುರಂಗ TCP, UDP ಮತ್ತು DNS ಒಯ್ಯುತ್ತದೆ, ಆಯ್ದ DNS ಉತ್ತರಿಸದಿದ್ದರೆ ಪರ್ಯಾಯ ರಿಜಾಲ್ವರ್ ಬಳಸುತ್ತದೆ.</string>
+
+    <string name="search_hint">ನಗರ ಅಥವಾ ದೇಶ ಹುಡುಕಿ</string>
+    <string name="region_all">ಎಲ್ಲಾ</string>
+    <string name="smart_title">ಸ್ಮಾರ್ಟ್ ಸ್ಥಳ</string>
+    <string name="smart_subtitle">ಅತಿ ವೇಗದ ಸರ್ವರ್</string>
+    <string name="premium_badge">ಪ್ರೀಮಿಯಂ</string>
+    <string name="no_match">“%1$s” ಗೆ ಯಾವುದೇ ಸರ್ವರ್ ಹೊಂದಿಕೆಯಾಗಿಲ್ಲ.</string>
+
+    <string name="section_connection">ಸಂಪರ್ಕ</string>
+    <string name="section_protocol">ಪ್ರೋಟೊಕಾಲ್</string>
+    <string name="section_dns">DNS</string>
+    <string name="section_appearance">ನೋಟ</string>
+    <string name="auto_connect_note">ಆ್ಯಪ್ ತೆರೆದ ಕೂಡಲೇ ಸುರಂಗ ಆರಂಭವಾಗುತ್ತದೆ</string>
+    <string name="kill_switch_note">ಸುರಂಗ ವಿಫಲವಾದರೆ DNS ತಡೆದಿಟ್ಟು ಸೋರಿಕೆ ತಪ್ಪಿಸುತ್ತದೆ</string>
+    <string name="protocol_note">TCP ಮತ್ತು UDP ಎರಡೂ ಸುರಂಗದ ಮೂಲಕ ಹೋಗುತ್ತವೆ. TCP ಮೋಡ್ ಸಾಮಾನ್ಯ UDP ತೆಗೆದುಹಾಕುತ್ತದೆ ಹಾಗೆ ಕಟ್ಟುನಿಟ್ಟಿನ ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲೂ ಕೆಲಸ ಮಾಡುತ್ತದೆ; DNS ಯಾವಾಗಲೂ ಆನ್ ಇರುತ್ತದೆ.</string>
+    <string name="protocol_auto">ಸ್ವಯಂ</string>
+    <string name="protocol_auto_note">ನಿಮಗೆ ಉತ್ತಮ ಪ್ರೋಟೊಕಾಲ್ ಆಯ್ಕೆಯಾಗುತ್ತದೆ</string>
+    <string name="protocol_udp">UDP</string>
+    <string name="protocol_udp_note">ಅತಿ ವೇಗ — ಸ್ಟ್ರೀಮಿಂಗ್‌ಗೆ ಉತ್ತಮ</string>
+    <string name="protocol_tcp">TCP</string>
+    <string name="protocol_tcp_note">ಕಟ್ಟುನಿಟ್ಟಿನ ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿ ಅತಿ ವಿಶ್ವಾಸಾರ್ಹ</string>
+    <string name="dns_auto">ಸ್ವಯಂ (ಕ್ಲೌಡ್‌ಫ್ಲೇರ್ + ಗೂಗಲ್)</string>
+    <string name="dns_cloudflare">ಕ್ಲೌಡ್‌ಫ್ಲೇರ್</string>
+    <string name="dns_google">ಗೂಗಲ್</string>
+    <string name="theme_dark">ಡಾರ್ಕ್</string>
+    <string name="theme_light">ಲೈಟ್</string>
+    <string name="theme_system">ಸಿಸ್ಟಂ</string>
+
+    <string name="about_heading">ನಿಂಜಾ VPN %1$s</string>
+    <string name="about_subtitle">ಪ್ಯಾಕೇಜ್ app.ninjavpn.android — ಅದೇ ಆ್ಯಪ್, ಚಂದಾದಾರಿಕೆ ಗೇಟ್ ತೆಗೆದಿದೆ.</string>
+    <string name="about_changed_title">ಏನು ಬದಲಾಯಿತು</string>
+    <string name="about_changed_1">ಪ್ರತಿ ಸರ್ವರ್‌ನ ಪ್ರೀಮಿಯಂ ಫ್ಲ್ಯಾಗ್ ನಿಜ ಮಾಡಲಾಗಿದೆ.</string>
+    <string name="about_changed_2">ಸರ್ವರ್ ಒತ್ತಿದರೆ ನೇರವಾಗಿ ಆಯ್ಕೆಗೆ ಹೋಗುತ್ತದೆ — ಅಪ್‌ಗ್ರೇಡ್ ಶೀಟ್ ಇಲ್ಲ.</string>
+    <string name="about_changed_3">ಸರ್ವರ್ ಐಡಿ, ಪ್ರೋಟೊಕಾಲ್, DNS ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಬದಲಾಗಿಲ್ಲ.</string>
+    <string name="about_why_title">ಹಿಂದಿನ ಬಿಲ್ಡ್‌ನಲ್ಲಿ ಸಂಚಾರ ಏಕೆ ಇರಲಿಲ್ಲ</string>
+    <string name="about_why_body">ಸುರಂಗಕ್ಕೆ DNS ವಿಳಾಸಗಳನ್ನು ಮಾತ್ರ ರೂಟ್ ಮಾಡಲಾಗುತ್ತಿತ್ತು ಮತ್ತು ಪ್ರತಿ ಉತ್ತರವನ್ನೂ ಕೈಯಿಂದ ಕಟ್ಟಬೇಕಿತ್ತು. ಒಂದು ಹುಡುಕಾಟ ವಿಫಲವಾದರೆ ಎಲ್ಲಾ ಆ್ಯಪ್‌ಗಳ ಹೆಸರು ಪರಿಹಾರ ನಿಂತು ಫೋನ್ ಸಂಪರ್ಕಗೊಂಡಂತೆ ಕಾಣುತ್ತಿತ್ತು ಆದರೆ ಇಂಟರ್ನೆಟ್ ಇರುತ್ತಿರಲಿಲ್ಲ.</string>
+    <string name="about_now_title">ಈಗ ಸುರಂಗ ಏನು ಒಯ್ಯುತ್ತದೆ</string>
+    <string name="about_now_body">ಪೂರ್ಣ ಸುರಂಗ: ಒಂದು ವಿಳಾಸ, ಡೀಫಾಲ್ಟ್ ರೂಟ್ ಮತ್ತು ಆಯ್ದ DNS. TCP ಮತ್ತು UDP ಸುರಕ್ಷಿತ ಸಾಕೆಟ್‌ಗಳ ಮೂಲಕ ಹೊರಗೆ ಹೋಗಿ ಉತ್ತರಗಳು ಸರಿಯಾದ ಚೆಕ್‌ಸಮ್ ಜೊತೆ ಬರೆಯಲಾಗುತ್ತವೆ, ಹಾಗಾಗಿ ಪುಟ, ಆ್ಯಪ್ ಮತ್ತು ಹುಡುಕಾಟ ಎಲ್ಲವೂ ಕೆಲಸ ಮಾಡುತ್ತವೆ. ಆಯ್ದ DNS ಉತ್ತರಿಸದಿದ್ದರೆ ಸಾಮಾನ್ಯ ನೆಟ್‌ವರ್ಕ್‌ನ ರಿಜಾಲ್ವರ್ ಬಳಸಲಾಗುತ್ತದೆ. ಸಂಪರ್ಕ ವಿಫಲವಾದರೆ ಕಿಲ್ ಸ್ವಿಚ್ ಇಂಟರ್ಫೇಸ್ ಆನ್ ಇಡುತ್ತದೆ (ಸಂಚಾರ ತಡೆ).</string>
+    <string name="about_server_title">ಇನ್ನೂ ಸರ್ವರ್ ಕಡೆ</string>
+    <string name="about_server_body">ಪ್ಯಾಚ್ ಆ್ಯಪ್‌ನ ಒಳಗಿನ ತಡೆಯನ್ನು ತೆಗೆಯುತ್ತದೆ. ಬ್ಯಾಕೆಂಡ್ ಖಾತೆ ಪ್ರಕಾರ ಪ್ರೀಮಿಯಂ ಸುರಂಗವನ್ನು ಮಿತಿಗೊಳಿಸಿದರೆ ಅದು ಕಡಿತಗೊಂಡ ಅಥವಾ ನಿಧಾನ ಸಂಪರ್ಕವಾಗಿ ಕಾಣುತ್ತದೆ.</string>
+</resources>

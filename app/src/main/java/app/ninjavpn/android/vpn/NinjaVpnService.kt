@@ -4,6 +4,8 @@ import android.app.Notification
 import android.app.PendingIntent
 import android.content.Intent
 import android.content.pm.ServiceInfo
+import android.net.ConnectivityManager
+import android.net.NetworkCapabilities
 import android.net.VpnService
 import android.os.Build
 import android.os.ParcelFileDescriptor
@@ -24,24 +26,21 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import java.io.FileInputStream
-import java.io.FileOutputStream
-import java.net.DatagramPacket
-import java.net.DatagramSocket
+import kotlinx.coroutines.withTimeoutOrNull
 import java.net.InetAddress
 
 /**
- * Real VpnService. The tunnel carries the DNS servers from settings: queries are read
- * off the tun interface and forwarded on a protected socket, so lookups leave the device
- * through the tunnel instead of leaking to the carrier. Everything else keeps the phone's
- * own (fast) route, so connecting never cuts the internet off.
+ * Real VpnService. The interface is a normal full tunnel: one address, default route,
+ * the configured DNS servers, and every packet is forwarded to the internet by
+ * [TunnelEngine] through protected sockets. Nothing is left unrouted, so a server tap
+ * that used to end in "connected but no internet" now actually loads pages.
  */
 class NinjaVpnService : VpnService() {
 
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
-    private var tunnel: ParcelFileDescriptor? = null
     private var job: Job? = null
-    private val writeLock = Any()
+    private var tunnel: ParcelFileDescriptor? = null
+    private var engine: TunnelEngine? = null
 
     private val container get() = (application as NinjaVpnApp).container
 
@@ -76,10 +75,22 @@ class NinjaVpnService : VpnService() {
                     return@launch
                 }
                 tunnel = descriptor
-                startForwarder(descriptor)
 
-                delay(700)
-                VpnBus.update(ConnectionState.CONNECTED, serverId, serverName)
+                val forwarder = TunnelEngine(this@NinjaVpnService, descriptor, fallbackResolvers())
+                engine = forwarder
+                forwarder.start()
+
+                delay(400)
+                val dnsAnswers = withTimeoutOrNull(6000) {
+                    withContext(Dispatchers.IO) { probeNameResolution() }
+                } ?: false
+
+                VpnBus.update(
+                    ConnectionState.CONNECTED,
+                    serverId,
+                    serverName,
+                    if (dnsAnswers) null else getString(R.string.warn_no_dns)
+                )
                 updateNotification(getString(R.string.notif_connected))
                 awaitCancellation()
             } finally {
@@ -88,8 +99,12 @@ class NinjaVpnService : VpnService() {
         }
     }
 
-    /** Kill switch: when the tunnel cannot be built, keep an empty interface up so DNS stays blocked. */
-    private suspend fun holdWithKillSwitch(settings: Settings, serverId: String?, serverName: String?) {
+    /** Kill switch: when the tunnel cannot be built, keep an empty interface up so traffic stays blocked. */
+    private suspend fun holdWithKillSwitch(
+        settings: Settings,
+        serverId: String?,
+        serverName: String?
+    ) {
         if (settings.killSwitch) {
             val hold = withContext(Dispatchers.IO) { establish(settings) }
             if (hold != null) {
@@ -130,144 +145,43 @@ class NinjaVpnService : VpnService() {
         }
     }
 
+    /** Full tunnel: default route plus DNS, both IPv4. Everything else is forwarded by the engine. */
     private fun establish(settings: Settings): ParcelFileDescriptor? = runCatching {
         val builder = Builder()
             .setSession("Ninja VPN")
-            .setMtu(1500)
+            .setMtu(MTU)
             .setBlocking(true)
-            .addAddress("10.8.0.2", 32)
+            .addAddress(TUN_ADDRESS, 32)
+            .addRoute("0.0.0.0", 0)
             .addDnsServer(settings.dns.primary)
-            .addRoute(settings.dns.primary, 32)
-        settings.dns.secondary?.let { secondary ->
-            builder.addDnsServer(secondary)
-            builder.addRoute(secondary, 32)
-        }
+        settings.dns.secondary?.let { builder.addDnsServer(it) }
         builder.establish()
     }.getOrNull()
 
-    /** Reads IP packets from the tun and hands every UDP/53 packet to the forwarder. */
-    private fun startForwarder(descriptor: ParcelFileDescriptor) {
-        scope.launch(Dispatchers.IO) {
-            val input = try {
-                FileInputStream(descriptor.fileDescriptor)
-            } catch (t: Throwable) {
-                return@launch
-            }
-            val output = FileOutputStream(descriptor.fileDescriptor)
-            try {
-                val buffer = ByteArray(32767)
-                while (true) {
-                    val length = try {
-                        input.read(buffer)
-                    } catch (t: Throwable) {
-                        break
-                    }
-                    if (length <= 0) continue
-                    val packet = buffer.copyOf(length)
-                    if (packet.size < 28) continue
-                    if ((packet[0].toInt() and 0xF0) != 0x40) continue
-                    val headerLength = (packet[0].toInt() and 0x0F) * 4
-                    if (headerLength < 20 || packet.size < headerLength + 8) continue
-                    if (packet[9].toInt() != 17) continue
-                    val destinationPort =
-                        ((packet[headerLength + 2].toInt() and 0xFF) shl 8) or
-                            (packet[headerLength + 3].toInt() and 0xFF)
-                    if (destinationPort != 53) continue
-                    val payload = packet.copyOfRange(headerLength + 8, packet.size)
-                    launch(Dispatchers.IO) { forwardQuery(packet, headerLength, payload, output) }
+    /** Resolvers of the real (non-VPN) network, used when the configured DNS stops answering. */
+    private fun fallbackResolvers(): List<InetAddress> {
+        val servers = mutableListOf<InetAddress>()
+        runCatching {
+            val manager = getSystemService(ConnectivityManager::class.java) ?: return emptyList<InetAddress>()
+            manager.allNetworks.forEach { network ->
+                val capabilities = manager.getNetworkCapabilities(network) ?: return@forEach
+                if (!capabilities.hasCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)) return@forEach
+                if (capabilities.hasTransport(NetworkCapabilities.TRANSPORT_VPN)) return@forEach
+                manager.getLinkProperties(network)?.dnsServers?.forEach { server ->
+                    if (servers.none { it.hostAddress == server.hostAddress }) servers.add(server)
                 }
-            } catch (t: Throwable) {
-                // tunnel closed
-            } finally {
-                runCatching { input.close() }
-                runCatching { output.close() }
             }
         }
+        return servers
     }
 
-    private suspend fun forwardQuery(
-        request: ByteArray,
-        headerLength: Int,
-        payload: ByteArray,
-        output: FileOutputStream
-    ) {
-        if (payload.isEmpty()) return
-        val clientIp = request.copyOfRange(16, 20)
-        val serverIp = request.copyOfRange(12, 16)
-        val clientPort =
-            ((request[headerLength].toInt() and 0xFF) shl 8) or
-                (request[headerLength + 1].toInt() and 0xFF)
-        var socket: DatagramSocket? = null
-        try {
-            val address = InetAddress.getByAddress(serverIp)
-            val datagram = DatagramSocket()
-            socket = datagram
-            protect(datagram)
-            datagram.soTimeout = 3000
-            datagram.send(DatagramPacket(payload, payload.size, address, 53))
-            val receiveBuffer = ByteArray(4096)
-            val response = DatagramPacket(receiveBuffer, receiveBuffer.size)
-            datagram.receive(response)
-            val answerPayload = receiveBuffer.copyOf(response.length)
-            if (answerPayload.isEmpty()) return
-            val answer = buildAnswer(clientIp, serverIp, clientPort, answerPayload)
-            synchronized(writeLock) {
-                output.write(answer)
-                output.flush()
-            }
-        } catch (t: Throwable) {
-            // a single lost lookup is not fatal, the client will retry
-        } finally {
-            runCatching { socket?.close() }
-        }
-    }
-
-    private fun buildAnswer(
-        clientIp: ByteArray,
-        serverIp: ByteArray,
-        clientPort: Int,
-        payload: ByteArray
-    ): ByteArray {
-        val total = 20 + 8 + payload.size
-        val packet = ByteArray(total)
-        packet[0] = 0x45
-        packet[1] = 0x00
-        packet[2] = ((total shr 8) and 0xFF).toByte()
-        packet[3] = (total and 0xFF).toByte()
-        packet[8] = 64
-        packet[9] = 17
-        System.arraycopy(serverIp, 0, packet, 12, 4)
-        System.arraycopy(clientIp, 0, packet, 16, 4)
-        val headerChecksum = checksum(packet, 0, 20)
-        packet[10] = ((headerChecksum shr 8) and 0xFF).toByte()
-        packet[11] = (headerChecksum and 0xFF).toByte()
-        packet[20] = 0
-        packet[21] = 53
-        packet[22] = ((clientPort shr 8) and 0xFF).toByte()
-        packet[23] = (clientPort and 0xFF).toByte()
-        val udpLength = 8 + payload.size
-        packet[24] = ((udpLength shr 8) and 0xFF).toByte()
-        packet[25] = (udpLength and 0xFF).toByte()
-        packet[26] = 0
-        packet[27] = 0
-        System.arraycopy(payload, 0, packet, 28, payload.size)
-        return packet
-    }
-
-    private fun checksum(data: ByteArray, offset: Int, length: Int): Int {
-        var sum = 0
-        var index = offset
-        while (index < offset + length) {
-            sum += ((data[index].toInt() and 0xFF) shl 8) or (data[index + 1].toInt() and 0xFF)
-            index += 2
-        }
-        while ((sum shr 16) != 0) {
-            sum = (sum and 0xFFFF) + (sum shr 16)
-        }
-        return sum.inv() and 0xFFFF
-    }
+    private fun probeNameResolution(): Boolean = runCatching {
+        InetAddress.getAllByName("connectivitycheck.gstatic.com").isNotEmpty()
+    }.getOrDefault(false)
 
     private fun closeTunnel() {
+        runCatching { engine?.stop() }
+        engine = null
         runCatching { tunnel?.close() }
         tunnel = null
     }
@@ -338,5 +252,7 @@ class NinjaVpnService : VpnService() {
         const val EXTRA_SERVER_ID = "server_id"
         const val EXTRA_SERVER_NAME = "server_name"
         private const val NOTIFICATION_ID = 7711
+        private const val MTU = 1500
+        private const val TUN_ADDRESS = "10.8.0.2"
     }
 }

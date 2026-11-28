@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">VPN நிலை</string>
+    <string name="channel_desc">நிஞ்சா VPN இயங்கும் போது சுரங்கப்பாதையின் நிலையைக் காட்டுகிறது</string>
+    <string name="notif_connecting">இணைக்கிறது…</string>
+    <string name="notif_connected">போக்குவரத்து சுரங்கப்பாதை வழியாகச் செல்கிறது</string>
+    <string name="notif_killswitch">கில் சுவிட்ச் சுரங்கப்பாதையைப் பிடித்துள்ளது</string>
+    <string name="action_disconnect">துண்டி</string>
+    <string name="action_connect">இணை</string>
+    <string name="action_please_wait">காத்திருங்கள்…</string>
+    <string name="action_reset">எல்லா அமைப்புகளையும் மீட்டமை</string>
+    <string name="err_establish">சுரங்கப்பாதை இடைமுகத்தை உருவாக்க முடியவில்லை</string>
+    <string name="err_killswitch_hold">சுரங்கப்பாதை தோல்வி — கில் சுவிட்ச் போக்குவரத்தைத் தடுத்து வைக்கிறது</string>
+    <string name="err_generic">இணைப்பு தோல்வி</string>
+    <string name="err_denied">VPN அனுமதி வழங்கப்படவில்லை</string>
+    <string name="warn_no_dns">இணைக்கப்பட்டது — பெயர் தேடல் இன்னும் பதிலளிக்கவில்லை</string>
+
+    <string name="title_home">Ninja VPN</string>
+    <string name="title_settings">அமைப்புகள்</string>
+    <string name="title_servers">இடத்தைத் தேர்ந்தெடு</string>
+    <string name="title_about">பற்றி</string>
+    <string name="cd_about">பற்றி</string>
+    <string name="cd_settings">அமைப்புகள்</string>
+    <string name="cd_back">பின்</string>
+    <string name="cd_choose_location">இடத்தைத் தேர்ந்தெடு</string>
+    <string name="cd_selected">தேர்ந்தெடுக்கப்பட்டது</string>
+
+    <string name="state_disconnected">இணைக்கப்படவில்லை</string>
+    <string name="state_connecting">இணைக்கிறது…</string>
+    <string name="state_connected">பாதுகாக்கப்பட்டது</string>
+    <string name="state_disconnecting">துண்டிக்கிறது…</string>
+    <string name="state_error">இணைப்புச் சிக்கல்</string>
+    <string name="sub_disconnected">சுரங்கப்பாதை வழியாகப் போக்குவரத்தை அனுப்ப இணை என்பதை அழுத்துங்கள்</string>
+    <string name="sub_connecting">%1$s க்கு சுரங்கப்பாதை அமைக்கிறது</string>
+    <string name="sub_connected">எல்லாப் போக்குவரத்தும் %1$s வழியாகச் செல்கிறது</string>
+    <string name="sub_disconnecting">சுரங்கப்பாதை மூடுகிறது</string>
+    <string name="sub_error">ஏதோ தவறு நடந்தது</string>
+
+    <string name="label_location">இடம்</string>
+    <string name="auto_connect">தானியங்கி இணைப்பு</string>
+    <string name="kill_switch">கில் சுவிட்ச்</string>
+    <string name="on">ஆன்</string>
+    <string name="off">ஆஃப்</string>
+    <string name="auto_connect_state">தானியங்கி இணைப்பு: %1$s</string>
+    <string name="kill_switch_state">கில் சுவிட்ச்: %1$s</string>
+    <string name="protocol_dns_state">நெறிமுறை: %1$s   ·   DNS: %2$s</string>
+    <string name="home_footer">சந்தா நீக்கப்பட்டது — பிரீமியம் குறியிட்டதோ இல்லையோ, ஒவ்வொரு சேவையகமும் இணைகிறது. சுரங்கப்பாதை TCP, UDP மற்றும் DNS ஐக் கொண்டு செல்கிறது; தேர்ந்தெடுத்த DNS பதிலளிக்காவிட்டால் மாற்றுத் தீர்வி பயன்படுத்தப்படும்.</string>
+
+    <string name="search_hint">நகரம் அல்லது நாட்டைத் தேடு</string>
+    <string name="region_all">அனைத்தும்</string>
+    <string name="smart_title">ஸ்மார்ட் இடம்</string>
+    <string name="smart_subtitle">வேகமான சேவையகம்</string>
+    <string name="premium_badge">பிரீமியம்</string>
+    <string name="no_match">“%1$s” உடன் எந்தச் சேவையகமும் பொருந்தவில்லை.</string>
+
+    <string name="section_connection">இணைப்பு</string>
+    <string name="section_protocol">நெறிமுறை</string>
+    <string name="section_dns">DNS</string>
+    <string name="section_appearance">தோற்றம்</string>
+    <string name="auto_connect_note">ஆப் திறந்தவுடன் சுரங்கப்பாதை தொடங்கும்</string>
+    <string name="kill_switch_note">சுரங்கப்பாதை தோல்வியடைந்தால் DNS ஐத் தடுத்து வைத்து கசிவைத் தவிர்க்கும்</string>
+    <string name="protocol_note">TCP மற்றும் UDP இரண்டும் சுரங்கப்பாதை வழியாகச் செல்கின்றன. TCP பயன்முறை சாதாரண UDP ஐ நீக்கி கடினமான நெட்வொர்க்குகளிலும் வேலை செய்யும்; DNS எப்போதும் இயங்கும்.</string>
+    <string name="protocol_auto">தானியங்கி</string>
+    <string name="protocol_auto_note">உங்களுக்கு சிறந்த நெறிமுறை தேர்ந்தெடுக்கப்படும்</string>
+    <string name="protocol_udp">UDP</string>
+    <string name="protocol_udp_note">மிக வேகமானது — ஸ்ட்ரீமிங்கிற்கு சிறந்தது</string>
+    <string name="protocol_tcp">TCP</string>
+    <string name="protocol_tcp_note">கடினமான நெட்வொர்க்குகளில் மிக நம்பகமானது</string>
+    <string name="dns_auto">தானியங்கி (கிளவுட்ஃபிளேர் + கூகுள்)</string>
+    <string name="dns_cloudflare">கிளவுட்ஃபிளேர்</string>
+    <string name="dns_google">கூகுள்</string>
+    <string name="theme_dark">இருண்ட</string>
+    <string name="theme_light">ஒளி</string>
+    <string name="theme_system">சிஸ்டம்</string>
+
+    <string name="about_heading">நிஞ்சா VPN %1$s</string>
+    <string name="about_subtitle">தொகுப்பு app.ninjavpn.android — அதே ஆப், சந்தா வாயில் நீக்கப்பட்டது.</string>
+    <string name="about_changed_title">என்ன மாற்றப்பட்டது</string>
+    <string name="about_changed_1">ஒவ்வொரு சேவையகத்தின் பிரீமியம் கொடியும் உண்மையாக்கப்பட்டது.</string>
+    <string name="about_changed_2">சேவையகத்தைத் தட்டினால் நேரடியாகத் தேர்வுக்குச் செல்லும் — மேம்படுத்தல் தாள் இல்லை.</string>
+    <string name="about_changed_3">சேவையக ஐடி, நெறிமுறைகள், DNS மற்றும் அமைப்புகள் மாற்றப்படவில்லை.</string>
+    <string name="about_why_title">முந்தைய பில்டில் போக்குவரத்து ஏன் இல்லை</string>
+    <string name="about_why_body">சுரங்கப்பாதையில் DNS முகவரிகள் மட்டுமே வழிமாற்றப்பட்டு, ஒவ்வொரு பதிலும் கையால் கட்டப்பட்டது. ஒரு தேடல் தோல்வியடைந்தால் எல்லா ஆப்புகளின் பெயர் தீர்வும் நின்று, மொபைல் இணைக்கப்பட்டது போல் தெரிந்தும் இணையம் இயங்கவில்லை.</string>
+    <string name="about_now_title">இப்போது சுரங்கப்பாதை என்ன கொண்டு செல்கிறது</string>
+    <string name="about_now_body">முழு சுரங்கப்பாதை: ஒரு முகவரி, இயல்புநிலை வழி மற்றும் தேர்ந்தெடுத்த DNS. TCP மற்றும் UDP பாதுகாக்கப்பட்ட சாக்கெட்டுகள் வழியாக வெளியே சென்று பதில்கள் சரியான செக்சம்களுடன் எழுதப்படுகின்றன, எனவே பக்கங்கள், ஆப்புகள், தேடல்கள் எல்லாம் வேலை செய்கின்றன. தேர்ந்தெடுத்த DNS பதிலளிக்காவிட்டால் சாதாரண நெட்வொர்க்கின் தீர்வி பயன்படுத்தப்படும். இணைப்பு தோல்வியடைந்தால் கில் சுவிட்ச் இடைமுகத்தை இயக்கியே வைக்கும் (போக்குவரத்து தடுக்கப்படும்).</string>
+    <string name="about_server_title">இன்னும் சேவையகப் பக்கம்</string>
+    <string name="about_server_body">பேட்ச் ஆப்பின் உட்புறத் தடையை நீக்குகிறது. பின்தளம் கணக்கின்படி பிரீமியம் சுரங்கப்பாதையை வரம்பிட்டால், அது துண்டிக்கப்பட்ட அல்லது மெதுவான இணைப்பாகவே தெரியும்.</string>
+</resources>

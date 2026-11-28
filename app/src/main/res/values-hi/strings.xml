@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">VPN स्थिति</string>
+    <string name="channel_desc">निंजा VPN चलने के दौरान टनल की स्थिति दिखाता है</string>
+    <string name="notif_connecting">कनेक्ट हो रहा है…</string>
+    <string name="notif_connected">ट्रैफ़िक टनल से जा रहा है</string>
+    <string name="notif_killswitch">किल स्विच ने टनल पकड़ रखी है</string>
+    <string name="action_disconnect">डिस्कनेक्ट</string>
+    <string name="action_connect">कनेक्ट</string>
+    <string name="action_please_wait">कृपया रुकें…</string>
+    <string name="action_reset">सभी सेटिंग्स रीसेट करें</string>
+    <string name="err_establish">टनल इंटरफ़ेस नहीं बन सका</string>
+    <string name="err_killswitch_hold">टनल विफल — किल स्विच ट्रैफ़िक ब्लॉक रखता है</string>
+    <string name="err_generic">कनेक्शन विफल</string>
+    <string name="err_denied">VPN अनुमति नहीं दी गई</string>
+    <string name="warn_no_dns">कनेक्टेड — नाम खोज अभी जवाब नहीं दे रही</string>
+
+    <string name="title_home">Ninja VPN</string>
+    <string name="title_settings">सेटिंग्स</string>
+    <string name="title_servers">स्थान चुनें</string>
+    <string name="title_about">परिचय</string>
+    <string name="cd_about">परिचय</string>
+    <string name="cd_settings">सेटिंग्स</string>
+    <string name="cd_back">वापस</string>
+    <string name="cd_choose_location">स्थान चुनें</string>
+    <string name="cd_selected">चयनित</string>
+
+    <string name="state_disconnected">कनेक्टेड नहीं</string>
+    <string name="state_connecting">कनेक्ट हो रहा है…</string>
+    <string name="state_connected">सुरक्षित</string>
+    <string name="state_disconnecting">डिस्कनेक्ट हो रहा है…</string>
+    <string name="state_error">कनेक्शन में समस्या</string>
+    <string name="sub_disconnected">टनल से ट्रैफ़िक भेजने के लिए कनेक्ट दबाएँ</string>
+    <string name="sub_connecting">%1$s तक टनल बन रही है</string>
+    <string name="sub_connected">सारा ट्रैफ़िक %1$s से जा रहा है</string>
+    <string name="sub_disconnecting">टनल बंद हो रही है</string>
+    <string name="sub_error">कुछ गड़बड़ हुई</string>
+
+    <string name="label_location">स्थान</string>
+    <string name="auto_connect">ऑटो-कनेक्ट</string>
+    <string name="kill_switch">किल स्विच</string>
+    <string name="on">चालू</string>
+    <string name="off">बंद</string>
+    <string name="auto_connect_state">ऑटो-कनेक्ट: %1$s</string>
+    <string name="kill_switch_state">किल स्विच: %1$s</string>
+    <string name="protocol_dns_state">प्रोटोकॉल: %1$s   ·   DNS: %2$s</string>
+    <string name="home_footer">सदस्यता हटा दी गई — प्रीमियम चिह्नित हो या न हो, हर सर्वर कनेक्ट होता है। टनल TCP, UDP और DNS ले जाती है, चुना हुआ DNS जवाब न दे तो वैकल्पिक रिज़ॉल्वर काम आता है।</string>
+
+    <string name="search_hint">शहर या देश खोजें</string>
+    <string name="region_all">सभी</string>
+    <string name="smart_title">स्मार्ट स्थान</string>
+    <string name="smart_subtitle">सबसे तेज़ सर्वर</string>
+    <string name="premium_badge">प्रीमियम</string>
+    <string name="no_match">“%1$s” से कोई सर्वर नहीं मिला।</string>
+
+    <string name="section_connection">कनेक्शन</string>
+    <string name="section_protocol">प्रोटोकॉल</string>
+    <string name="section_dns">DNS</string>
+    <string name="section_appearance">दिखावट</string>
+    <string name="auto_connect_note">ऐप खुलते ही टनल शुरू हो जाती है</string>
+    <string name="kill_switch_note">टनल विफल हो तो DNS ब्लॉक रखकर लीक रोकता है</string>
+    <string name="protocol_note">TCP और UDP दोनों टनल से जाते हैं। TCP मोड सामान्य UDP हटा देता है ताकि सख़्त नेटवर्क पर भी चले; DNS हमेशा चालू रहता है।</string>
+    <string name="protocol_auto">स्वचालित</string>
+    <string name="protocol_auto_note">आपके लिए सबसे अच्छा प्रोटोकॉल चुना जाता है</string>
+    <string name="protocol_udp">UDP</string>
+    <string name="protocol_udp_note">सबसे तेज़ — स्ट्रीमिंग के लिए सर्वोत्तम</string>
+    <string name="protocol_tcp">TCP</string>
+    <string name="protocol_tcp_note">सख़्त नेटवर्क पर सबसे भरोसेमंद</string>
+    <string name="dns_auto">स्वचालित (क्लाउडफ्लेयर + गूगल)</string>
+    <string name="dns_cloudflare">क्लाउडफ्लेयर</string>
+    <string name="dns_google">गूगल</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="theme_light">लाइट</string>
+    <string name="theme_system">सिस्टम</string>
+
+    <string name="about_heading">निंजा VPN %1$s</string>
+    <string name="about_subtitle">पैकेज app.ninjavpn.android — वही ऐप, सदस्यता द्वार हटाया गया।</string>
+    <string name="about_changed_title">क्या बदला गया</string>
+    <string name="about_changed_1">हर सर्वर का प्रीमियम फ़्लैग सही किया गया है।</string>
+    <string name="about_changed_2">सर्वर पर टैप सीधे चयन तक पहुँचता है — कोई अपग्रेड शीट नहीं।</string>
+    <string name="about_changed_3">सर्वर आईडी, प्रोटोकॉल, DNS और सेटिंग्स अछूते हैं।</string>
+    <string name="about_why_title">पिछले बिल्ड में ट्रैफ़िक क्यों नहीं चला</string>
+    <string name="about_why_body">टनल में सिर्फ़ DNS पते रूट होते थे और हर जवाब हाथ से बनाना पड़ता था। एक खोज विफल होते ही सभी ऐप्स का नाम-समाधान बंद हो जाता और फ़ोन कनेक्टेड दिखता पर इंटरनेट नहीं चलता।</string>
+    <string name="about_now_title">अब टनल क्या ले जाती है</string>
+    <string name="about_now_body">पूरी टनल: एक पता, डिफ़ॉल्ट रूट और चुने हुए DNS। TCP और UDP सुरक्षित सॉकेट से बाहर जाते हैं और जवाब सही चेकसम के साथ वापस लिखे जाते हैं, इसलिए पेज, ऐप और खोज सब चलते हैं। चुना हुआ DNS जवाब न दे तो सामान्य नेटवर्क का रिज़ॉल्वर इस्तेमाल होता है। कनेक्ट विफल हो तो किल स्विच इंटरफ़ेस चालू रखता है (ट्रैफ़िक ब्लॉक)।</string>
+    <string name="about_server_title">अब भी सर्वर की ओर</string>
+    <string name="about_server_body">पैच ऐप के अंदरूनी रोक को हटाता है। बैकएंड खाते के हिसाब से प्रीमियम टनल सीमित करे तो वह टूटे या धीमे कनेक्शन के रूप में दिखेगा।</string>
+</resources>

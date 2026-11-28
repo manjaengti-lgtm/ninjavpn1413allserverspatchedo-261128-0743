@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">VPN స్థితి</string>
+    <string name="channel_desc">నింజా VPN నడుస్తున్నప్పుడు సొరంగ స్థితిని చూపుతుంది</string>
+    <string name="notif_connecting">కనెక్ట్ అవుతోంది…</string>
+    <string name="notif_connected">ట్రాఫిక్ సొరంగం ద్వారా వెళ్తోంది</string>
+    <string name="notif_killswitch">కిల్ స్విచ్ సొరంగాన్ని పట్టుకుని ఉంది</string>
+    <string name="action_disconnect">డిస్‌కనెక్ట్</string>
+    <string name="action_connect">కనెక్ట్</string>
+    <string name="action_please_wait">వేచి ఉండండి…</string>
+    <string name="action_reset">అన్ని సెట్టింగ్‌లు రీసెట్ చేయి</string>
+    <string name="err_establish">సొరంగ ఇంటర్‌ఫేస్ సృష్టించలేకపోయాం</string>
+    <string name="err_killswitch_hold">సొరంగం విఫలం — కిల్ స్విచ్ ట్రాఫిక్‌ను ఆపి ఉంచుతుంది</string>
+    <string name="err_generic">కనెక్షన్ విఫలం</string>
+    <string name="err_denied">VPN అనుమతి ఇవ్వలేదు</string>
+    <string name="warn_no_dns">కనెక్ట్ అయింది — పేరు శోధన ఇంకా సమాధానం ఇవ్వడం లేదు</string>
+
+    <string name="title_home">Ninja VPN</string>
+    <string name="title_settings">సెట్టింగ్‌లు</string>
+    <string name="title_servers">స్థానాన్ని ఎంచుకో</string>
+    <string name="title_about">గురించి</string>
+    <string name="cd_about">గురించి</string>
+    <string name="cd_settings">సెట్టింగ్‌లు</string>
+    <string name="cd_back">వెనుకకు</string>
+    <string name="cd_choose_location">స్థానాన్ని ఎంచుకో</string>
+    <string name="cd_selected">ఎంచుకున్నారు</string>
+
+    <string name="state_disconnected">కనెక్ట్ కాలేదు</string>
+    <string name="state_connecting">కనెక్ట్ అవుతోంది…</string>
+    <string name="state_connected">రక్షితం</string>
+    <string name="state_disconnecting">డిస్‌కనెక్ట్ అవుతోంది…</string>
+    <string name="state_error">కనెక్షన్ సమస్య</string>
+    <string name="sub_disconnected">సొరంగం ద్వారా ట్రాఫిక్ పంపడానికి కనెక్ట్ నొక్కండి</string>
+    <string name="sub_connecting">%1$s కి సొరంగం సిద్ధమవుతోంది</string>
+    <string name="sub_connected">మొత్తం ట్రాఫిక్ %1$s ద్వారా వెళ్తోంది</string>
+    <string name="sub_disconnecting">సొరంగం మూస్తోంది</string>
+    <string name="sub_error">ఏదో తప్పు జరిగింది</string>
+
+    <string name="label_location">స్థానం</string>
+    <string name="auto_connect">ఆటో-కనెక్ట్</string>
+    <string name="kill_switch">కిల్ స్విచ్</string>
+    <string name="on">ఆన్</string>
+    <string name="off">ఆఫ్</string>
+    <string name="auto_connect_state">ఆటో-కనెక్ట్: %1$s</string>
+    <string name="kill_switch_state">కిల్ స్విచ్: %1$s</string>
+    <string name="protocol_dns_state">ప్రోటోకాల్: %1$s   ·   DNS: %2$s</string>
+    <string name="home_footer">సబ్‌స్క్రిప్షన్ తీసేయబడింది — ప్రీమియం గుర్తు ఉన్నా లేకున్నా ప్రతి సర్వర్ కనెక్ట్ అవుతుంది. సొరంగం TCP, UDP మరియు DNS ను తీసుకువెళ్తుంది, ఎంచుకున్న DNS సమాధానం ఇవ్వకపోతే ప్రత్యామ్నాయ రిజాల్వర్ వాడబడుతుంది.</string>
+
+    <string name="search_hint">నగరం లేదా దేశాన్ని శోధించు</string>
+    <string name="region_all">అన్నీ</string>
+    <string name="smart_title">స్మార్ట్ స్థానం</string>
+    <string name="smart_subtitle">వేగవంతమైన సర్వర్</string>
+    <string name="premium_badge">ప్రీమియం</string>
+    <string name="no_match">“%1$s” తో ఏ సర్వర్ సరిపోలలేదు.</string>
+
+    <string name="section_connection">కనెక్షన్</string>
+    <string name="section_protocol">ప్రోటోకాల్</string>
+    <string name="section_dns">DNS</string>
+    <string name="section_appearance">రూపం</string>
+    <string name="auto_connect_note">యాప్ తెరిచిన వెంటనే సొరంగం మొదలవుతుంది</string>
+    <string name="kill_switch_note">సొరంగం విఫలమైతే DNS ను ఆపి ఉంచి లీక్ నివారిస్తుంది</string>
+    <string name="protocol_note">TCP మరియు UDP రెండూ సొరంగం ద్వారా వెళ్తాయి. TCP మోడ్ సాధారణ UDP ను తీసేసి కఠిన నెట్‌వర్క్‌లలో కూడా పనిచేస్తుంది; DNS ఎప్పుడూ ఆన్‌లో ఉంటుంది.</string>
+    <string name="protocol_auto">స్వయంచాలక</string>
+    <string name="protocol_auto_note">మీకు ఉత్తమ ప్రోటోకాల్ ఎంచుకోబడుతుంది</string>
+    <string name="protocol_udp">UDP</string>
+    <string name="protocol_udp_note">అతి వేగం — స్ట్రీమింగ్‌కు ఉత్తమం</string>
+    <string name="protocol_tcp">TCP</string>
+    <string name="protocol_tcp_note">కఠిన నెట్‌వర్క్‌లలో అత్యంత నమ్మకమైనది</string>
+    <string name="dns_auto">స్వయంచాలక (క్లౌడ్‌ఫ్లేర్ + గూగుల్)</string>
+    <string name="dns_cloudflare">క్లౌడ్‌ఫ్లేర్</string>
+    <string name="dns_google">గూగుల్</string>
+    <string name="theme_dark">డార్క్</string>
+    <string name="theme_light">లైట్</string>
+    <string name="theme_system">సిస్టమ్</string>
+
+    <string name="about_heading">నింజా VPN %1$s</string>
+    <string name="about_subtitle">ప్యాకేజీ app.ninjavpn.android — అదే యాప్, సబ్‌స్క్రిప్షన్ గేట్ తీసేయబడింది.</string>
+    <string name="about_changed_title">ఏం మార్చబడింది</string>
+    <string name="about_changed_1">ప్రతి సర్వర్ యొక్క ప్రీమియం ఫ్లాగ్ నిజం చేయబడింది.</string>
+    <string name="about_changed_2">సర్వర్ నొక్కితే నేరుగా ఎంపికకు వెళ్తుంది — అప్‌గ్రేడ్ షీట్ లేదు.</string>
+    <string name="about_changed_3">సర్వర్ ఐడీలు, ప్రోటోకాల్‌లు, DNS మరియు సెట్టింగ్‌లు మారలేదు.</string>
+    <string name="about_why_title">మునుపటి బిల్డ్‌లో ట్రాఫిక్ ఎందుకు లేదు</string>
+    <string name="about_why_body">సొరంగంలో DNS చిరునామాలు మాత్రమే రూట్ చేయబడి, ప్రతి సమాధానం చేతితో నిర్మించబడింది. ఒక శోధన విఫలమైతే అన్ని యాప్‌ల పేరు పరిష్కారం ఆగి, ఫోన్ కనెక్ట్ అయినట్టు కనిపిస్తూ ఇంటర్నెట్ పనిచేయలేదు.</string>
+    <string name="about_now_title">ఇప్పుడు సొరంగం ఏం మోస్తుంది</string>
+    <string name="about_now_body">పూర్తి సొరంగం: ఒక చిరునామా, డిఫాల్ట్ రూట్ మరియు ఎంచుకున్న DNS. TCP మరియు UDP రక్షిత సాకెట్‌ల ద్వారా బయటకు వెళ్లి సమాధానాలు సరైన చెక్‌సమ్‌లతో తిరిగి రాయబడతాయి, కాబట్టి పేజీలు, యాప్‌లు, శోధనలు అన్నీ పనిచేస్తాయి. ఎంచుకున్న DNS సమాధానం ఇవ్వకపోతే సాధారణ నెట్‌వర్క్ రిజాల్వర్ వాడబడుతుంది. కనెక్ట్ విఫలమైతే కిల్ స్విచ్ ఇంటర్‌ఫేస్ ఆన్‌లో ఉంచుతుంది (ట్రాఫిక్ ఆపివేయబడుతుంది).</string>
+    <string name="about_server_title">ఇంకా సర్వర్ వైపే</string>
+    <string name="about_server_body">ప్యాచ్ యాప్ లోపలి అడ్డును తీసేస్తుంది. బ్యాకెండ్ ఖాతా ప్రకారం ప్రీమియం సొరంగాన్ని పరిమితం చేస్తే అది కట్ అయిన లేదా నెమ్మదైన కనెక్షన్‌గానే కనిపిస్తుంది.</string>
+</resources>

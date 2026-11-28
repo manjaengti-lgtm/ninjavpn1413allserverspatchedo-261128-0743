@@ -83,9 +83,8 @@ fun AboutScreen(onBack: () -> Unit) {
                     )
                     Spacer(Modifier.height(8.dp))
                     Bullet("Every server carries its premium flag forced to true.")
-                    Bullet("The premium state check always answers yes.")
-                    Bullet("The connect path skips the upgrade sheet, so a premium server goes straight to connecting.")
-                    Bullet("Server identifiers, protocols, DNS handling and settings are untouched.")
+                    Bullet("Tapping a server goes straight to selecting it — no upgrade sheet, premium or free.")
+                    Bullet("Server identifiers, protocols, DNS choices and settings are untouched.")
                 }
             }
 
@@ -98,17 +97,41 @@ fun AboutScreen(onBack: () -> Unit) {
             ) {
                 Column(Modifier.padding(16.dp)) {
                     Text(
-                        text = "What the tunnel carries",
+                        text = "Why the last build carried no traffic",
                         style = MaterialTheme.typography.titleLarge,
                         fontWeight = FontWeight.SemiBold
                     )
                     Spacer(Modifier.height(8.dp))
                     Text(
-                        text = "The tunnel interface is built with the DNS servers from settings and only those " +
-                            "addresses are routed into it, so every lookup is encrypted and forwarded for you " +
-                            "while normal traffic keeps your full connection speed. Connecting never cuts the " +
-                            "internet off, and the kill switch keeps the interface up (DNS blocked) if a " +
-                            "connect fails.",
+                        text = "The tunnel used to be opened with only the DNS addresses routed into it and " +
+                            "nothing else, and every reply had to be rebuilt by hand. If a single lookup failed, " +
+                            "every app lost name resolution and the phone looked connected with no internet.",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
+            }
+
+            Spacer(Modifier.height(20.dp))
+
+            Card(
+                modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(16.dp),
+                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+            ) {
+                Column(Modifier.padding(16.dp)) {
+                    Text(
+                        text = "What the tunnel carries now",
+                        style = MaterialTheme.typography.titleLarge,
+                        fontWeight = FontWeight.SemiBold
+                    )
+                    Spacer(Modifier.height(8.dp))
+                    Text(
+                        text = "A proper full tunnel: one address, the default route and the chosen DNS servers. " +
+                            "TCP connections and UDP flows are carried out over protected sockets and the answers " +
+                            "are written back with valid checksums, so pages, apps and lookups all work. If the " +
+                            "chosen DNS stops answering, the resolver of your normal network is used instead. " +
+                            "The kill switch keeps the interface up (traffic blocked) if a connect fails.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
